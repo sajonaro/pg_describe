@@ -20,6 +20,7 @@
  *                        inner query.
  */
 #include "postgres.h"
+#include "utils/tuplestore.h"
 #include "fmgr.h"
 
 #include "funcapi.h"
